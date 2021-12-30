@@ -2,7 +2,7 @@
 
 Team Members -
 
-Name                Address       Hobbies
+   Name                Address       Hobbies
 
 1.Abhishek M N     -  Vijayapur    Playing badminton, Reading.
 
